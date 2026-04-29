@@ -1,0 +1,107 @@
+.project-card {
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background-color: var(--bg-color);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+  border-color: var(--text-secondary);
+}
+
+.project-thumbnail {
+  height: 200px;
+  width: 100%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid var(--border-color);
+}
+
+@media (min-width: 768px) {
+  .project-thumbnail {
+    height: 180px;
+  }
+}
+
+.grad-1 { background: linear-gradient(135deg, #2c3e50, #3498db); }
+.grad-2 { background: linear-gradient(135deg, #e67e22, #f39c12); }
+.grad-3 { background: linear-gradient(135deg, #8e44ad, #9b59b6); }
+.grad-4 { background: linear-gradient(135deg, #16a085, #1abc9c); }
+
+.thumbnail-overlay {
+  background: rgba(13, 17, 23, 0.7);
+  padding: 8px 16px;
+  border-radius: 4px;
+}
+
+.thumbnail-title {
+  color: #fff;
+  font-weight: 600;
+  font-size: 14px;
+  text-align: center;
+}
+
+.project-details {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.project-title {
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.project-title .repo-icon {
+  margin-right: 8px;
+  color: var(--text-secondary);
+}
+
+.project-title a {
+  color: var(--link-color);
+  word-break: break-word;
+}
+
+.project-desc {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-bottom: 16px;
+  flex: 1;
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.project-meta {
+  display: flex;
+  align-items: center;
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-top: auto;
+}
+
+.repo-language-color {
+  position: relative;
+  top: 1px;
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 50%;
+  margin-right: 6px;
+}
